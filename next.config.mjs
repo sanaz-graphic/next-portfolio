@@ -1,14 +1,11 @@
-/** @type {import('next').NextConfig} */
+ /** @type {import('next').NextConfig} */
 const nextConfig = {
-  /* config options here */
-  turbopack: {
-    rules: {
-      "*.css": {
-        loaders: ["@tailwindcss/turbopack"],
-        as: "*.css",
-      },
-    },
+  output: 'export',
+  images: {
+    unoptimized: true,
   },
+  basePath: '',
+  assetPrefix: '',
 };
 
 export default nextConfig;
