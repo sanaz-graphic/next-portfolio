@@ -50,7 +50,7 @@ export default function Home() {
           <div className="flex-1 flex justify-center">
             <div className="w-64 h-64 md:w-80 md:h-80 rounded-full border-4 border-white shadow-xl overflow-hidden relative">
                <Image 
-                  src="/profile.jpg" 
+                   src="/next-portfolio/profile.jpg"
                   alt="عکس پروفایل ساناز"
                   fill
                   className="object-cover"
@@ -87,4 +87,4 @@ export default function Home() {
 
     </main>
   );
-}
+}n
