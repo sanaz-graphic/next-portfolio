@@ -1,8 +1,8 @@
  import Link from 'next/link';
 import Image from 'next/image';
+import { Code2, Palette, Layout, Sparkles, Send } from 'lucide-react';
 
 export default function Home() {
-  // لیست مهارت‌های تو با درصد یا سطح تسلط
   const skills = [
     { name: 'HTML', level: 'پیشرفته' },
     { name: 'CSS', level: 'پیشرفته' },
@@ -12,10 +12,28 @@ export default function Home() {
     { name: 'Photoshop', level: 'پیشرفته' },
   ];
 
+  const services = [
+    {
+      icon: Layout,
+      title: 'طراحی رابط کاربری و وب‌سایت',
+      desc: 'طراحی صفحات مدرن، واکنش‌گرا (Responsive) و چشم‌نواز متناسب با هویت برند شما.',
+    },
+    {
+      icon: Code2,
+      title: 'توسعه فرانت‌اند با React و Next.js',
+      desc: 'پیاده‌سازی کدنویسی سریع، بهینه و استاندارد وب‌سایت‌ها و اپلیکیشن‌های تحت وب.',
+    },
+    {
+      icon: Palette,
+      title: 'طراحی گرافیک و هویت بصری',
+      desc: 'طراحی بنر، پوستر، رابط کاربری و المان‌های گرافیکی با فتوشاپ و ابزارهای حرفه‌ای.',
+    },
+  ];
+
   return (
     <main className="min-h-screen bg-gray-50">
       
-      {/* بخش اول: معرفی و عکس */}
+      {/* بخش معرفی */}
       <section className="min-h-[85vh] flex items-center justify-center px-6">
         <div className="max-w-4xl mx-auto flex flex-col md:flex-row items-center justify-between gap-10">
           
@@ -50,10 +68,11 @@ export default function Home() {
           <div className="flex-1 flex justify-center">
             <div className="w-64 h-64 md:w-80 md:h-80 rounded-full border-4 border-white shadow-xl overflow-hidden relative">
                <Image 
-                   src="/next-portfolio/profile.jpg"
+                  src="/next-portfolio/profile-v2.jpg" 
                   alt="عکس پروفایل ساناز"
-                  fill
-                  className="object-cover"
+                  width={320}
+                  height={320}
+                  className="object-cover w-full h-full"
                   priority
                />
             </div>
@@ -61,14 +80,49 @@ export default function Home() {
         </div>
       </section>
 
-      {/* بخش دوم: مهارت‌ها */}
+      {/* بخش خدمات من */}
+      <section className="py-20 px-6 bg-gray-50 border-t border-gray-100">
+        <div className="max-w-5xl mx-auto">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl font-bold text-[#1E2A38] mb-3">
+              خدمات من
+            </h2>
+            <p className="text-gray-600">
+              ترکیبی از هنر گرافیک و کدنویسی برای ساخت تجربه‌های دیجیتال ماندگار
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            {services.map((service, index) => {
+              const IconComponent = service.icon;
+              return (
+                <div 
+                  key={index}
+                  className="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition border border-gray-100 flex flex-col"
+                >
+                  <div className="w-12 h-12 bg-[#1E2A38]/10 text-[#1E2A38] rounded-lg flex items-center justify-center mb-4">
+                    <IconComponent size={24} />
+                  </div>
+                  <h3 className="text-lg font-bold text-gray-800 mb-2">
+                    {service.title}
+                  </h3>
+                  <p className="text-gray-600 text-sm leading-relaxed">
+                    {service.desc}
+                  </p>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      {/* بخش مهارت‌ها */}
       <section className="py-20 px-6 bg-white border-t border-gray-100">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl font-bold text-center text-[#1E2A38] mb-10">
             مهارت‌های من
           </h2>
           
-          {/* گرید مهارت‌ها */}
           <div className="grid grid-cols-2 md:grid-cols-3 gap-6">
             {skills.map((skill, index) => (
               <div 
@@ -85,6 +139,28 @@ export default function Home() {
         </div>
       </section>
 
+      {/* بنر دعوت به همکاری (CTA) */}
+      <section className="py-16 px-6 bg-[#1E2A38] text-white">
+        <div className="max-w-4xl mx-auto text-center">
+          <div className="flex justify-center mb-4">
+            <Sparkles size={32} className="text-blue-300" />
+          </div>
+          <h2 className="text-2xl md:text-3xl font-bold mb-4">
+            ایده‌ای برای پروژه بعدی دارید؟
+          </h2>
+          <p className="text-gray-300 mb-8 max-w-xl mx-auto">
+            من آماده همکاری در پروژه‌های طراحی رابط کاربری، توسعه وب‌سایت و طراحی گرافیک هستم. بیایید با هم شروع کنیم!
+          </p>
+          <Link 
+            href="/contact"
+            className="inline-flex items-center gap-2 bg-white text-[#1E2A38] hover:bg-gray-100 px-8 py-3 rounded-lg font-bold transition shadow-md"
+          >
+            <Send size={18} />
+            سفارش پروژه / تماس با من
+          </Link>
+        </div>
+      </section>
+
     </main>
   );
-}n
+}

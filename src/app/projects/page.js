@@ -1,5 +1,5 @@
- import Link from 'next/link';
-import { ExternalLink, FolderGit2 } from 'lucide-react';
+import Link from 'next/link';
+import { ExternalLink, FolderGit2, Palette } from 'lucide-react';
 
 export default function Projects() {
   const projects = [
@@ -23,6 +23,13 @@ export default function Projects() {
       tech: ['Next.js', 'Tailwind', 'React'],
       link: '/contact',
       isExternal: false,
+    },
+    {
+      title: 'طراحی گرافیک و رابط کاربری (UI/UX)',
+      description: 'طراحی هویت بصری، پوستر، بنر و رابط کاربری مدرن با تمرکز بر اصول گرافیک و تجربه کاربری.',
+      tech: ['Photoshop', 'UI/UX', 'Visual Identity'],
+      link: '/contact',
+      isExternal: false,
     }
   ];
 
@@ -40,7 +47,11 @@ export default function Projects() {
               className="bg-white p-6 rounded-xl shadow-md hover:shadow-xl transition-all duration-300 flex flex-col border border-gray-100"
             >
               <h2 className="text-xl font-bold text-gray-800 mb-3 flex items-center gap-2">
-                <FolderGit2 size={20} className="text-[#1E2A38]" />
+                {project.isExternal ? (
+                  <FolderGit2 size={20} className="text-[#1E2A38]" />
+                ) : (
+                  <Palette size={20} className="text-[#1E2A38]" />
+                )}
                 {project.title}
               </h2>
               

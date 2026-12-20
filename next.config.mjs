@@ -5,7 +5,6 @@ const nextConfig = {
     unoptimized: true,
   },
   basePath: '/next-portfolio',
-  assetPrefix: '/next-portfolio',
 };
 
 export default nextConfig;
