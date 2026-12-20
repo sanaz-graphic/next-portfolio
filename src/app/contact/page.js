@@ -1,7 +1,7 @@
   "use client";
 
 import { useState } from 'react';
-import { Mail, Send, Loader2, CheckCircle2, AlertCircle, User, MessageSquare } from 'lucide-react';
+import { Mail, Send, Loader2, CheckCircle2, AlertCircle, User, MessageSquare, Phone } from 'lucide-react';
 
 export default function Contact() {
   // وضعیت فرم: idle (آماده), submitting (در حال ارسال), success (موفق), error (خطا)
@@ -146,16 +146,37 @@ export default function Contact() {
           </form>
         </div>
 
-        {/* اطلاعات تماس */}
-        <div className="mt-8 bg-white p-4 rounded-xl shadow-sm border border-gray-100 flex items-center gap-4">
-          <div className="bg-blue-50 p-3 rounded-lg text-[#1E2A38]">
-            <Mail className="h-6 w-6" />
-          </div>
-          <div>
-            <p className="text-sm text-gray-500">ایمیل</p>
-            <p className="font-semibold text-gray-800" dir="ltr">sanaz.1365215@gmail.com</p>
-          </div>
-        </div>
+
+<div className="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
+  
+  {/* کارت ایمیل */}
+  <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-100 flex items-center gap-4">
+    <div className="bg-blue-50 p-3 rounded-lg text-[#1E2A38]">
+      <Mail className="h-6 w-6" />
+    </div>
+    <div>
+      <p className="text-sm text-gray-500">ایمیل</p>
+      <p className="font-semibold text-gray-800 text-sm" dir="ltr">sanaz.1365215@gmail.com</p>
+    </div>
+  </div>
+
+  {/* کارت واتساپ */}
+  <a 
+    href="https://wa.me/98911799747" 
+    target="_blank" 
+    rel="noopener noreferrer"
+    className="bg-white p-4 rounded-xl shadow-sm border border-gray-100 flex items-center gap-4 hover:shadow-md hover:border-green-200 transition"
+  >
+    <div className="bg-green-50 p-3 rounded-lg text-green-600">
+      <Phone className="h-6 w-6" />
+    </div>
+    <div>
+      <p className="text-sm text-gray-500">واتساپ (ارتباط سریع)</p>
+      <p className="font-semibold text-gray-800 text-sm" dir="ltr">+98 911 799 7747</p>
+    </div>
+  </a>
+
+</div>
 
       </div>
     </main>

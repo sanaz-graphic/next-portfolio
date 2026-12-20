@@ -10,6 +10,14 @@ export default function Footer() {
 
         <div className="flex gap-6">
           <a 
+            href="https://wa.me/98911799747" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            className="text-sm text-gray-600 hover:text-green-600 transition"
+          >
+            واتساپ
+          </a>
+          <a 
             href="https://github.com/sanaz-graphic" 
             target="_blank" 
             rel="noopener noreferrer"
