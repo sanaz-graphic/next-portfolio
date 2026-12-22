@@ -1,5 +1,9 @@
 import Link from 'next/link';
 import { ExternalLink, FolderGit2, Palette } from 'lucide-react';
+export const metadata = {
+  title: 'پروژه‌ها و نمونه‌کارها',
+  description: 'نمونه‌کارهای ساناز شامل اپلیکیشن‌های React، وب‌سایت Next.js و طراحی رابط کاربری و گرافیک.',
+};
 
 export default function Projects() {
   const projects = [

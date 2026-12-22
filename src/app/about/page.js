@@ -1,3 +1,7 @@
+export const metadata = {
+  title: 'درباره من',
+  description: 'آشنایی با ساناز؛ فارغ‌التحصیل گرافیک و برنامه‌نویس فرانت‌اند مسلط به React، Next.js و Tailwind CSS.',
+};
 import Link from 'next/link';
 import { Palette, Code2, Target, CheckCircle2 } from 'lucide-react';
 
