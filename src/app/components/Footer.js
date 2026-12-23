@@ -26,7 +26,7 @@ export default function Footer() {
             گیت‌هاب
           </a>
           <a 
-            href="mailto:sanaz.1365215@gmail.com" 
+            href="mailto:sana.1365215@gmail.com" 
             className="text-sm text-gray-600 hover:text-[#1E2A38] transition"
           >
             ایمیل

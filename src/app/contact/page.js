@@ -156,7 +156,7 @@ export default function Contact() {
     </div>
     <div>
       <p className="text-sm text-gray-500">ایمیل</p>
-      <p className="font-semibold text-gray-800 text-sm" dir="ltr">sanaz.1365215@gmail.com</p>
+      <p className="font-semibold text-gray-800 text-sm" dir="ltr">sana.1365215@gmail.com</p>
     </div>
   </div>
 
