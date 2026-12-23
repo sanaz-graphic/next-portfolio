@@ -8,49 +8,58 @@ export const metadata = {
     default: 'ساناز | طراح گرافیک و برنامه‌نویس فرانت‌اند',
     template: '%s | ساناز',
   },
-  description: 'پورتفولیوی حرفه‌ای ساناز؛ ترکیبی از طراحی گرافیک، رابط کاربری (UI/UX) و توسعه فرانت‌اند با React و Next.js. آماده همکاری در پروژه‌های دورکاری و بین‌المللی.',
+  description:
+    'پورتفولیوی ساناز، فارغ‌التحصیل گرافیک و برنامه‌نویس فرانت‌اند. طراحی رابط کاربری، توسعه وب‌سایت با React و Next.js و طراحی گرافیک حرفه‌ای.',
   keywords: [
     'ساناز',
     'طراح گرافیک',
     'برنامه‌نویس فرانت‌اند',
-    'طراحی سایت',
+    'طراحی وب‌سایت',
+    'طراحی رابط کاربری',
     'React',
     'Next.js',
     'Tailwind CSS',
-    'UI/UX',
-    'فتوشاپ',
-    'دورکاری',
+    'فریلنسر',
+    'پورتفولیو',
   ],
   authors: [{ name: 'ساناز' }],
   creator: 'ساناز',
-  robots: {
-    index: true,
-    follow: true,
-  },
   alternates: {
     canonical: '/',
   },
   openGraph: {
     type: 'website',
     locale: 'fa_IR',
-    url: 'https://sanaz-graphic.github.io/next-portfolio/',
+    url: '/',
     siteName: 'پورتفولیوی ساناز',
     title: 'ساناز | طراح گرافیک و برنامه‌نویس فرانت‌اند',
-    description: 'طراحی رابط کاربری، توسعه وب‌سایت با Next.js و طراحی گرافیک حرفه‌ای.',
+    description:
+      'ترکیب هنر گرافیک و کدنویسی برای ساخت تجربه‌های دیجیتال ماندگار. مشاهده نمونه‌کارها و خدمات ساناز.',
     images: [
       {
-        url: 'https://sanaz-graphic.github.io/next-portfolio/profile-v2.jpg',
-        width: 500,
-        height: 500,
-        alt: 'عکس پروفایل ساناز - طراح گرافیک و برنامه‌نویس فرانت‌اند',
+        url: '/next-portfolio/og-image.jpg',
+        width: 1200,
+        height: 630,
+        alt: 'ساناز - طراح گرافیک و برنامه‌نویس فرانت‌اند',
       },
     ],
   },
   twitter: {
-    card: 'summary',
+    card: 'summary_large_image',
     title: 'ساناز | طراح گرافیک و برنامه‌نویس فرانت‌اند',
-    description: 'طراحی رابط کاربری، توسعه وب‌سایت با Next.js و طراحی گرافیک حرفه‌ای.',
-    images: ['https://sanaz-graphic.github.io/next-portfolio/profile-v2.jpg'],
+    description:
+      'ترکیب هنر گرافیک و کدنویسی برای ساخت تجربه‌های دیجیتال ماندگار.',
+    images: ['/next-portfolio/og-image.jpg'],
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+    },
   },
 };
 
