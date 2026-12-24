@@ -30,17 +30,18 @@ export const metadata = {
   openGraph: {
     type: 'website',
     locale: 'fa_IR',
-    url: '/',
+    url: 'https://sanaz-graphic.github.io/next-portfolio/',
     siteName: 'پورتفولیوی ساناز',
     title: 'ساناز | طراح گرافیک و برنامه‌نویس فرانت‌اند',
     description:
       'ترکیب هنر گرافیک و کدنویسی برای ساخت تجربه‌های دیجیتال ماندگار. مشاهده نمونه‌کارها و خدمات ساناز.',
     images: [
       {
-        url: '/next-portfolio/og-image.jpg',
+        url: 'https://sanaz-graphic.github.io/next-portfolio/og-image.jpg',
         width: 1200,
         height: 630,
         alt: 'ساناز - طراح گرافیک و برنامه‌نویس فرانت‌اند',
+         type: 'image/jpeg',
       },
     ],
   },
@@ -49,7 +50,7 @@ export const metadata = {
     title: 'ساناز | طراح گرافیک و برنامه‌نویس فرانت‌اند',
     description:
       'ترکیب هنر گرافیک و کدنویسی برای ساخت تجربه‌های دیجیتال ماندگار.',
-    images: ['/next-portfolio/og-image.jpg'],
+    images: ['https://sanaz-graphic.github.io/next-portfolio/og-image.jpg'],
   },
   robots: {
     index: true,
